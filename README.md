@@ -17,7 +17,7 @@
 <h2 align="center">🎟️ Beyond a Standard CRUD App</h2>
 
 <p align="center">
-  <strong>Evenzo</strong> is a full-stack MERN event booking platform engineered to solve real-world ticketing challenges. From preventing double-booking to managing automated waitlists and ensuring secure entry with QR-based e-tickets, Evenzo is built for scale and reliability..
+  <strong>Evenzo</strong> is a full-stack MERN event booking platform engineered to solve real-world ticketing challenges. From preventing double-booking to managing automated waitlists and ensuring secure entry with QR-based e-tickets, Evenzo is built for scale and reliability.
 </p>
 
 ---
